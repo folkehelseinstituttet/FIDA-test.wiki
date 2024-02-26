@@ -32,6 +32,5 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 
 # API informasjon
 (Avsnittet skal bli MYE bedre - lenkene under virker ikke enda)
-- Oversikt over metadata - nyttig for de som skjønner nøklene https://test-dhis2.fhi.no/api/dataSets/JEJzg6zV2kh.json
 - Litt mer kompakt - kun dataelementene som finnes - her   sykdom og hvilke tall: https://test-dhis2.fhi.no/api/dataSets/JEJzg6zV2kh?fields=name,id,dataSetElements[dataElement[id,displayName]]
 - Verdiene for Oslo kommune, uke 1 i 2024: https://test-dhis2.fhi.no/api/dataValueSets.json?dataSet=JEJzg6zV2kh&period=2024W1&orgUnit=s37fc6k2BzA
