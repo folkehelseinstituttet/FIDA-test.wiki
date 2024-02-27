@@ -31,6 +31,7 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
  - Ikke bestemt
 
 # API informasjon
-(Avsnittet skal bli MYE bedre - lenkene under virker ikke enda)
-- Litt mer kompakt - kun dataelementene som finnes - her   sykdom og hvilke tall: https://test-dhis2.fhi.no/api/dataSets/JEJzg6zV2kh?fields=name,id,dataSetElements[dataElement[id,displayName]]
-- Verdiene for Oslo kommune, uke 1 i 2024: https://test-dhis2.fhi.no/api/dataValueSets.json?dataSet=JEJzg6zV2kh&period=2024W1&orgUnit=s37fc6k2BzA
+Dataproduktet Det er laget et dataset som heter `LabDBResp`. Se (den litt utdaterte) [DHIS2 dokumentasjonen](https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-240/data.html#webapi_reading_data_values) for mer avanserte spørringer. 
+
+- En liste over relevante metadata (egentlig navnet på sykdommen og hva slags intern ID den har) - her   sykdom og hvilke tall: https://test-dhis2.fhi.no/api/dataSets/JEJzg6zV2kh?fields=name,id,dataSetElements[dataElement[id,displayName]]
+- Verdiene for Oslo kommune, uke 1 i 2024: https://test-dhis2.fhi.no/api/dataValueSets.json?dataSet=LabDBResp&period=2024W1&orgUnit=0301&dataSetIdScheme=code&inputDataSetIdScheme=code&inputOrgUnitIdScheme=code&orgUnitIdScheme=name&categoryOptionComboIdScheme=name&dataElementIdScheme=name (erstatt `dataValueSets.json` med `dataValueSets.csv`for å få en csv-fil
