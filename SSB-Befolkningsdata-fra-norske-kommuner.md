@@ -16,4 +16,6 @@ Statistikk fra SSB (lenke kommer!) som viser befolkning pr kommuner brutt opp p√
 # API informasjon
 Dataproduktet Det er laget et dataset som heter `SSB_Befolkning`. Se (den litt utdaterte) [DHIS2 dokumentasjonen](https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-240/data.html#webapi_reading_data_values) for mer avanserte sp√∏rringer. 
  
-<mer info kommer senere>
+Her er et eksempel som viser befolkningen i Oslo for alle alderskategorier i 2024 (egentlig 1.1.24 men alle dager har samme tall):
+
+https://test-dhis2.fhi.no/api/dataValueSets.json?dataElement=SSB_Befolkning&period=20240101&orgUnit=0301&inputDataElementIdScheme=code&inputOrgUnitIdScheme=code&orgUnitIdScheme=name&&categoryOptionComboIdScheme=name&dataElementIdScheme=name&attributeOptionComboIdScheme=name
