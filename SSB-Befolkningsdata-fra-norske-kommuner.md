@@ -18,4 +18,4 @@ Dataproduktet Det er laget et dataset som heter `SSB_Befolkning`. Se (den litt u
  
 Her er et eksempel som viser befolkningen i Oslo for alle alderskategorier i 2024 (egentlig 1.1.24 men alle dager har samme tall):
 
-https://test-dhis2.fhi.no/api/dataValueSets.json?dataElement=SSB_Befolkning&period=2024W01&orgUnit=0301&inputDataElementIdScheme=code&inputOrgUnitIdScheme=code&orgUnitIdScheme=name&&categoryOptionComboIdScheme=name&dataElementIdScheme=name&attributeOptionComboIdScheme=name
+https://test-dhis2-2.fhi-test.com/api/dataValueSets.json?dataElement=SSB_Befolkning&period=2024W01&orgUnit=0301&inputDataElementIdScheme=code&inputOrgUnitIdScheme=code&orgUnitIdScheme=name&&categoryOptionComboIdScheme=name&dataElementIdScheme=name&attributeOptionComboIdScheme=name
