@@ -10,7 +10,8 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 # Datagrunnlag
 ## Variable
 - Resultatet og antall laboratorietester som gjelder luftvei og gastro-sykdommer.
-- Kommunenummer 
+- Kommunenummer
+- Alderskategorier
 
 ## Oppdatering
 <ikke bestemt, sannsynligvis ukentlig eller daglig
