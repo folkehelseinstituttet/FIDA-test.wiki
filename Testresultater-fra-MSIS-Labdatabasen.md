@@ -32,7 +32,11 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 - Rhinovirus
 - RS_virus
 #### Gastro
- - Ikke bestemt
+- Adenovirus
+- Astrovirus
+- Norovirus
+- Rotavirus
+- Sapovirus
 
 # API informasjon
 For dataproduktet er det laget et dataset (DHIS2 term) som heter `LabDBResp`. Se (den litt utdaterte) [DHIS2 dokumentasjonen](https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-240/data.html#webapi_reading_data_values) for mer avanserte spørringer. Her er to eksempler på spørringer over https (som krever at du er logget inn i DHIS2 applikasjonen på forhånd fordi brukernavn/passord ikke er en del av kallet). 
