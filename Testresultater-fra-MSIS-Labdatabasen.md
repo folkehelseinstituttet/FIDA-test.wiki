@@ -22,6 +22,7 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 
 ### Sykdommer/Agens
 #### Luftvei
+Resultatene stammer fra prøver tatt i luftveiene
 - Adenovirus
 - Bordetella_pertussis (kikhoste)
 - Chlamydia_pneumoniae
@@ -32,7 +33,8 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 - Rhinovirus
 - RS_virus
 #### Gastro
-- Adenovirus (funnet i avføring, dette er andre tall en tilsvarende for luftveisagens)
+Resultatene stammer fra prøver tatt i avføring
+- Adenovirus 
 - Astrovirus
 - Norovirus
 - Rotavirus
