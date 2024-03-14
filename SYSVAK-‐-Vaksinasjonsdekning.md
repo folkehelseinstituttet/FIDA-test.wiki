@@ -29,3 +29,4 @@ Ting å være obs på:
 - Datasettet er modellert som antall vaksinerte og antall ikke-vaksinerte i hver gruppering
 - Aldersgruppene er per nå 0-7, 8-17, 18-65 og 65+
 - Det er ingen innebygget funksjon for å håndtere spesialtilpassede perioder (som influensasesonger). Sesong blir derfor modellert som f.eks. juli 2021 - juni 2022. Formatet for dette i APIet er 2021July (dette er altså ikke juli 2021, men årsperioden juli 2021 - juni 2022).
+- Begrensning per nå: Tall kun tilgjengelig for kommunenummer som er gyldig i 2024. Dette skal adresseres i fremtiden.
