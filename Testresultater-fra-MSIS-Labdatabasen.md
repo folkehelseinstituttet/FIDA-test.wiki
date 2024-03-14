@@ -32,7 +32,7 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 - Rhinovirus
 - RS_virus
 #### Gastro
-- Adenovirus
+- Adenovirus (funnet i avføring, dette er andre tall en tilsvarende for luftveisagens)
 - Astrovirus
 - Norovirus
 - Rotavirus
