@@ -1,0 +1,2 @@
+### Det er feil i wikien. Hva gjør jeg?
+Meld i fra i våre standard slack-kanal. Dersom du vil kan du gjerne be om editeringsrettigheter, noe av poenget med en wiki er at alle enkelt kan bidra! Bare sørg for det du skriver er riktig - og legg igjen en liten beskjed om hva du har endret (eget felt nederst på editeringssiden).
