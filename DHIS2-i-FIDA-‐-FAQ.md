@@ -9,9 +9,10 @@ De fleste ikke-programmere som ønsker tilgang gjør det for å se dataene. Det 
 DHIS2 løsningen blir ikke nødvendigvis den endelige presentasjonsformen. 
 
 ## Tilgang
-### Hvordan får jeg tilgang
-Du kan få tilgang dersom du er med i prosjektet og til å begynne med ber du om det i vår felles [slack-kanal](https://ksfiks.slack.com/archives/C062X15H2R5) - som det er KS gjengen som gir tilgang til. 
-Du kan risikere å miste tilganger senere, spesielt til deler av dataene. Dette er fordi vi er i en tidlig pilot-fase og felles visualisering/dashboard gjør data mye lettere å forholde seg til. 
+### Hvordan får jeg tilgang til DHIS2
+Du kan få tilgang dersom du er med i prosjektet og til å begynne med ber du om det i vår felles [slack-kanal](https://ksfiks.slack.com/archives/C062X15H2R5) - som KS har opprettet. Alle henvendelser går videre til FHI som gir deg tilgang.
+
+Vær klar over at vi er i en tidlig pilot-fase og at du  kan risikere å miste tilganger senere, spesielt til deler av dataene.  Ved å å gi deg tilgang til statistikk med fellesvisualisering/dashboard allerede nå blir det lettere å forholde seg til dataene og enklere for dere å tilbakemelding til oss om hva som må forbedres.
 
 ## Hjelp
 ### Hva kan jeg få av opplæring
