@@ -25,7 +25,7 @@ Full dokumentasjon på [DHIS2 sidene](https://docs.dhis2.org/en/use/user-guides/
 
 ## Endre graftype
 
-I tillegg til filtrering kan du faktisk endre graftypen, linje figuren over gjøres f.eks om til et søylediagram. (Noen graftyper er ikke helt kompatible, og da ser resultatene veldig rare ut, men det bedrer seg ofte ved å endre litt på valgene under  _Series/Category/Filter_ .
+I tillegg til filtrering kan du faktisk endre graftypen (dropdown oppe i venstre hjørne, farget gult). Linje figuren over gjøres f.eks om til et søylediagram. (Noen graftyper er ikke helt kompatible, og da ser resultatene veldig rare ut, men det bedrer seg ofte ved å endre litt på valgene under  _Series/Category/Filter_ .
 ![image](https://github.com/folkehelseinstituttet/FIDA/assets/56080140/83ebca52-8f26-47f7-bdbf-4052de4b4586)
 
 
