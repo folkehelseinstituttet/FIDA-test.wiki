@@ -22,3 +22,15 @@ Du kommer da inn i en egen app, og her kan du tilpasse (eller strengt tatt lage 
 - Du kan klikke på de grønne boksene (i eksemplet over Organisation unit/Period/Data og endre parametere der. Bare prøv deg fram. Ikke farlig :-;
 
 Full dokumentasjon på [DHIS2 sidene](https://docs.dhis2.org/en/use/user-guides/dhis-core-version-master/analysing-data/data-visualizer.html) - men all avansert bruk kan vi ikke gi støtte hjelp til enda!
+
+## Endre graftype
+
+I tillegg til filtrering kan du faktisk endre graftypen, linje figuren over gjøres f.eks om til et søylediagram. (Noen graftyper er ikke helt kompatible, og da ser resultatene veldig rare ut, men det bedrer seg ofte ved å endre litt på valgene under  _Series/Category/Filter_ .
+![image](https://github.com/folkehelseinstituttet/FIDA/assets/56080140/83ebca52-8f26-47f7-bdbf-4052de4b4586)
+
+
+
+
+
+
+
