@@ -1,7 +1,7 @@
 ## Introduksjon
 Det er tre nivåer på bruk av DHIS til visualisering:
 
-1. Superenkelt - Se et dashboard. Her trengs ingen opplæring.
+1. Superenkelt - Se et dashboard. Her trengs ingen opplæring. Det som ikke er helt intuitivt er at filtrene man kan sette gjelder for alle elementer, og for noen av grafene (f.eks landsbasis-oversikter), vil valg av enkeltkommuner/fylker gi summen av disse kommunene - og ikke individuelle grafer for hver av de valgte kommunene.
 1. **Ganske greit - Endre eksisterende presentasjon** (f.eks sykdom/kommune/tidsperiode)
 1. Avansert - Lage nye grafer. Krever litt forståelse av en datamodell som er under endring
 
