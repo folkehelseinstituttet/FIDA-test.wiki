@@ -12,8 +12,9 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 - Resultatet og antall laboratorietester som gjelder luftvei og gastro-sykdommer.
 - Kommunenummer
 - Alderskategorier
-- Totalt tester
-- Positive tester (negative = totalt - positive. Uavklarte er ikke med)
+- Negative tester
+- Positive tester 
+- (Uavklarte er ikke med)
 
 
 ## Oppdatering
