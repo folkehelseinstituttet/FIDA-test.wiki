@@ -3,7 +3,8 @@ De er beskrevet på egne sider - tidlige eksempler (blir endret/spisset senere)
 
 - [Data fra MSIS](MSIS-data)
 - [Resultater av tester fra MSIS labdatabasen](Testresultater-fra-MSIS-Labdatabasen)
-- [SYSVAK Vaksinasjon](SYSVAK-‐-Vaksinasjonsdekning)
+- [Data fra vaksinasjonsregisteret SYSVAK](SYSVAK-‐-Vaksinasjonsdekning)
+- [Data fra Dødsårsaksregister DÅR](https://github.com/folkehelseinstituttet/FIDA/wiki/D%C3%B8ds%C3%A5rsak)
 
 Dataproduktene vil ofte være tilgangstyrt og tilpasset bruken. Eksempler:  
 - En kommuneoverlege vil kunne se, på permanent basis' sensitive data fra MSIS for sin kommune. Geografiske forhold (pendling/institusjoner) kan og føre til 'need-to-know' for andre kommuner.
