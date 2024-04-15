@@ -69,6 +69,7 @@ I væreksempelet over vil det bety å lage en værmelding av typen *96% sannsynl
 
 ### Dataprodukt
 Det vi på disse sidene beskriver som **dataprodukter** er resultatet av analysen. Analysen kan i teorien inneholde en automatisk tolkning av dataene, men til å begynne med vil dataprodukter være tall (f.eks. antall, andeler).
+Eieren av dataproduktet vil i mange tilfeller være den dataansvarlige, i vårt tilfellet ansvarlig person for helse- eller smittevernregisteret. Eieren skal ha ansvaret for innholdet i dataproduktet som skal være tilpasset brukerbehovet og hensynta lovhjemler tilknyttet datakilden (f.eks. hva som kan utleveres og hvem som kan være rettmessig mottaker av dataproduktet).
 
 Et eksempel på dataprodukt er [utvalgte laboratorietest resultater fra MISIS Labdatabasen](Testresultater-fra-MSIS-Labdatabasen).
 
