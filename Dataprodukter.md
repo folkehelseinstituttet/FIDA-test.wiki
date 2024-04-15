@@ -57,7 +57,8 @@ Visualisering --> Tolkning
    
 ```
 ### Kilder
-Kildene ligger helt utenfor det FIDA leverer, det er data tidligere er samlet inn som dødsårsaksregisteret (DÅR), vaksinasjonsregisteret (SYSVAK) etc. Det er allikevel viktig å være klar over at disse er samlet inn for bestemte formål. Vi har ofte helseinformasjon og kildene er pålagt strenge regler for når de kan deles og med hvem. FIDA produserer statistikker som regnes som personsensitive data.
+Kildene ligger helt utenfor det FIDA leverer, det er personsensitive helsedata som tidligere er samlet inn til f.eks. dødsårsaksregisteret (DÅR), vaksinasjonsregisteret (SYSVAK) etc. Det er allikevel viktig å være klar over at disse er samlet inn for bestemte formål og kildene er pålagt strenge regler for når de kan deles og med hvem. 
+FIDA produserer statistikker som kan inneholde personsensitive data i form av tall som kan brukes til en re-identifisering av individer (indirekte identifiserbare personopplysninger).
 
 Eksempel på ikke-sensitive kildedata er - temperatur, vind, trykk. Disse kan alle hente fra f.eks yr.no. 
 
@@ -67,12 +68,12 @@ En eller flere kilder må analyseres som forberedelse til at dataene kan bli til
 I væreksempelet over vil det bety å lage en værmelding av typen *96% sannsynlighet for 10-20mm regn (ikke snø...) på Galdhøpiggen*.
 
 ### Dataprodukt
-Det vi på disse sidene beskriver som **dataprodukter** er resultatet av analysen. Analysen kan i teorien inneholde en automatisk tolkning av dataene, men til å begynne med vil dataprodukter være tall.
+Det vi på disse sidene beskriver som **dataprodukter** er resultatet av analysen. Analysen kan i teorien inneholde en automatisk tolkning av dataene, men til å begynne med vil dataprodukter være tall (f.eks. antall, andeler).
 
 Et eksempel på dataprodukt er [utvalgte laboratorietest resultater fra MISIS Labdatabasen](Testresultater-fra-MSIS-Labdatabasen).
 
 ### Rettigheter
-Fordi våre data er sensitive, skal de bare vises til godkjente brukere. Dataproduktet (se over) vil kunne være tilpasset/maskert ved at man f.eks bare får se data fra en bestemt kommune. Et mer komplisert eksempel vil være innsyns i egen kommune for alle sykdommer og i tillegg (kanskje midlertidig ...) for spesielt alvorlige sykdommer i nabokommunene.
+Fordi våre data er personsensitive, skal de bare vises til godkjente (dvs. autentiserte og autoriserte) brukere. Dataproduktet (se over) vil kunne være tilpasset/maskert ved at man f.eks bare får se data fra en bestemt kommune. Et mer komplisert eksempel vil være innsyns i egen kommune for alle sykdommer og i tillegg (kanskje midlertidig ...) for spesielt alvorlige sykdommer i nabokommunene.
 
 Dataproduktet 'antall tilfeller av covid' brukes altså både av Bergen og Stavanger, men en kommuneoverlege i Bergen vil som regel ikke se tall fra Stavanger. 
 
@@ -81,7 +82,7 @@ Dataproduktet, kombinert med dataminimering basert på rettigheter, kan vises fr
 Mange sluttbrukere vil oppfatte presentasjonen som det egentlige dataproduktet. Rettighetene er knyttet til selve dataene og ikke måten de er presentert på.
 
 ### Tolkning
-Ofte inneholder verken tall eller visualisering all informasjon nødvendig for å ta de riktige beslutningene. I vær-eksemplet over forteller ikke vanlig værmeldingen nok til å vurdere skredfare. Ta trengs tilleggsinformasjon og kunnskap om skred.
-Under korona-pandemien var dette veldig tydelig da antall smittetilfeller i befolkningen var strekt avhengig av hvor mange som testet seg: Det var da lett å tro at smitten økte. Eksperter vet dette og kan hjelpe andre å ta hensyn til det.
+Ofte inneholder verken tall eller visualisering all informasjon nødvendig for å ta de riktige beslutningene. I vær-eksemplet over forteller ikke vanlig værmeldingen nok til å vurdere skredfare. Da trengs tilleggsinformasjon og kunnskap om skred.
+Under korona-pandemien var dette veldig tydelig da antall smittetilfeller i befolkningen var sterkt avhengig av hvor mange som testet seg: Det var da lett å tro at smitten økte. Eksperter vet dette og kan hjelpe andre å ta hensyn til det.
 
 Tilbake til hva som oppfattes som et dataprodukt: For mange er det faktisk tolkningen som oppfattes som sluttproduktet. 
