@@ -2,7 +2,7 @@ NB! Dette er bare en demo på 'data-ark' om produkter. Alle avsnitt må oppdater
 
 # Beskrivelse
 [MSIS-Labdatabase](https://www.fhi.no/ut/msis/elektronisk-laboratoriemelding-til-msis-og-laboratoriedatabasen/) inneholder prøvesvar fra landets mikrobiologiske laboratorier.
-Statistikk fra databasen viser testaktivitet i form av antall positive og negative prøvesvar, samt positivitetsrate som en trend. Regnes som 'personsensitive data'. I første runde beregne på kommuneoverleger i Norge.
+Statistikk fra databasen viser testaktivitet i form av antall positive og negative prøvesvar, samt positivitetsrate som en trend, fordelt på geografi og prøveuke og -år. Statistikk fra MSIS-Labdatabasen i denne løsningen er indirekte identifiserbar, og er beregnet for tilgjengeliggjøring til kommuneleger etter autentisering og autorisering.
 
 ## Tilgjengelighet
 Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of concept.
@@ -15,9 +15,9 @@ MSIS-labdatabase: [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 Testaktivitet for luftveisagens og gastroenterittvirus
 - Geografi: Kommunenummer
 - Alderskategorier
-- Negative tester
-- Positive tester 
-- (Uavklarte er ikke med)
+- Antall negative tester
+- Antall positive tester 
+- Prøveår og uke
 
 
 ## Oppdatering
