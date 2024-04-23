@@ -71,7 +71,7 @@ I væreksempelet over vil det bety å lage en værmelding av typen *96% sannsynl
 Det vi på disse sidene beskriver som **dataprodukter** er resultatet av analysen. Analysen kan i teorien inneholde en automatisk tolkning av dataene, men til å begynne med vil dataprodukter være tall (f.eks. antall, andeler).
 Eieren av dataproduktet vil i mange tilfeller være den dataansvarlige, i vårt tilfellet ansvarlig person for helse- eller smittevernregisteret. Eieren skal ha ansvaret for innholdet i dataproduktet som skal være tilpasset brukerbehovet og hensynta lovhjemler tilknyttet datakilden (f.eks. hva som kan utleveres og hvem som kan være rettmessig mottaker av dataproduktet).
 
-Et eksempel på dataprodukt er [utvalgte laboratorietest resultater fra MISIS Labdatabasen](Testresultater-fra-MSIS-Labdatabasen).
+Et eksempel på dataprodukt er [utvalgte laboratorieresultater fra MSIS-Labdatabasen](Testresultater-fra-MSIS-Labdatabasen).
 
 ### Rettigheter
 Fordi våre data er personsensitive, skal de bare vises til godkjente (dvs. autentiserte og autoriserte) brukere. Dataproduktet (se over) vil kunne være tilpasset/maskert ved at man f.eks bare får se data fra en bestemt kommune. Et mer komplisert eksempel vil være innsyns i egen kommune for alle sykdommer og i tillegg (kanskje midlertidig ...) for spesielt alvorlige sykdommer i nabokommunene.
