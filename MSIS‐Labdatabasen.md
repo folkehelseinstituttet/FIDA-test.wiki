@@ -12,7 +12,7 @@ MSIS-labdatabase: [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 
 # Datagrunnlag
 ## Variabler
-- Testaktivitet for luftveisagens og gastroenterittvirus.
+Testaktivitet for luftveisagens og gastroenterittvirus
 - Geografi: Kommunenummer
 - Alderskategorier
 - Negative tester
@@ -28,15 +28,15 @@ MSIS-labdatabase: [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 #### Luftvei
 Resultatene stammer fra prøver tatt i luftveiene
 - Adenovirus
-- Bordetella_pertussis (kikhoste)
-- Chlamydia_pneumoniae
-- Influensa
+- _Bordetella pertussis_ (kikhoste)
+- _Chlamydia pneumoniae_
+- Influensavirus
 - Metapneumovirus
-- Mycoplasma_pneumoniae
-- Parainfluensa
+- _Mycoplasma pneumoniae_
+- Parainfluensavirus
 - Rhinovirus
-- RS_virus
-#### Gastro
+- RS-virus
+#### Gastroenterittvirus
 Resultatene stammer fra prøver tatt i avføring
 - Adenovirus 
 - Astrovirus
@@ -45,9 +45,9 @@ Resultatene stammer fra prøver tatt i avføring
 - Sapovirus
 
 # API informasjon
-For dataproduktet er det laget et dataset (DHIS2 term) som heter `LabDBResp` for luftveistester og `Tst-Gastro` for gastrotester. Se (den litt utdaterte) [DHIS2 dokumentasjonen](https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-240/data.html#webapi_reading_data_values) for mer avanserte spørringer. Her er to eksempler på spørringer over https (som krever at du er logget inn i DHIS2 applikasjonen på forhånd fordi brukernavn/passord ikke er en del av kallet). 
+For dataproduktet er det laget et dataset (DHIS2 term) som heter `LabDBResp` for luftveisagens og `Tst-Gastro` for gastroenterittvirus. Se (den litt utdaterte) [DHIS2 dokumentasjonen](https://docs.dhis2.org/en/develop/using-the-api/dhis-core-version-240/data.html#webapi_reading_data_values) for mer avanserte spørringer. Her er to eksempler på spørringer over https (som krever at du er logget inn i DHIS2 applikasjonen på forhånd fordi brukernavn/passord ikke er en del av kallet). 
 
 - En liste over relevante metadata (egentlig navnet på sykdommen og hva slags intern ID den har) - her   sykdom og hvilke tall: https://test-dhis2-2.fhi-test.com/api/dataSets/JEJzg6zV2kh?fields=name,id,dataSetElements[dataElement[id,displayName]]
 - Verdiene for luftveistester i Oslo kommune, uke 1 i 2024: https://test-dhis2-2.fhi-test.com/api/dataValueSets.json?dataSet=LabDBResp&period=2024W1&orgUnit=0301&dataSetIdScheme=code&inputDataSetIdScheme=code&inputOrgUnitIdScheme=code&orgUnitIdScheme=name&categoryOptionComboIdScheme=name&dataElementIdScheme=name (erstatt `dataValueSets.json` med `dataValueSets.csv`for å få en csv-fil
-- Verdiene for gastrotester i Oslo kommune i uke 1 2024: https://test-dhis2-2.fhi-test.com/api/dataValueSets.json?dataSet=Tst-Gastro&period=2024W1&orgUnit=0301&dataSetIdScheme=name&inputDataSetIdScheme=name&inputOrgUnitIdScheme=code&orgUnitIdScheme=name&categoryOptionComboIdScheme=name&dataElementIdScheme=name
+- Verdiene for gastroenterittvirus i Oslo kommune i uke 1 2024: https://test-dhis2-2.fhi-test.com/api/dataValueSets.json?dataSet=Tst-Gastro&period=2024W1&orgUnit=0301&dataSetIdScheme=name&inputDataSetIdScheme=name&inputOrgUnitIdScheme=code&orgUnitIdScheme=name&categoryOptionComboIdScheme=name&dataElementIdScheme=name
 
