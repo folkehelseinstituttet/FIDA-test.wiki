@@ -20,7 +20,7 @@ Henvendelser om MSIS-register sendes til msis.drift@fhi.no
 <ikke bestemt, sannsynligvis ukentlig eller daglig
 ## Spesielle detaljer
 
-### Sykdommer/Agens
+### Meldingspliktige sykdommer
 * Botulisme
 * Brucellose
 * Campylobacteriose
@@ -40,7 +40,7 @@ Henvendelser om MSIS-register sendes til msis.drift@fhi.no
 * Hepatitt C
 * Kikhoste
 * Kolera
-* Koronavirus med utbruddspotensial
+* Koronavirus med utbruddspotensial (covid-19)
 * Kusma
 * Legionellose
 * Lepra
@@ -71,7 +71,7 @@ Henvendelser om MSIS-register sendes til msis.drift@fhi.no
 * Tularemi
 * Tyfoidfeber
 * Vibrioinfeksjon
-* Virale infeksjoner i sentralnervesystemet
+* Virale infeksjoner i sentralnervesystemet (vil på sikt spesifisere ulike virus, inkludert TBE-infeksjon)
 * Yersiniose
 * Zikafeber-infeksjon
 
