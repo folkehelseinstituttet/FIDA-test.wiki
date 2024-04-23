@@ -1,16 +1,18 @@
 NB! Dette er bare en demo på 'data-ark' om produkter. Alle avsnitt må oppdateres etterhvert som det blir endringer. 
 
 # Beskrivelse
-Statistikk fra [MSIS](https://www.fhi.no/sm/smittevernveilederen/temakapitler/msis) om positive og negative prøver. Regnes som 'personsensitive data'. I første runde beregne på kommuneoverleger i Norge. 
+Statistikk fra [MSIS](https://www.fhi.no/sm/smittevernveilederen/temakapitler/msis) gir oversikt over meldingspliktige sykdommer. Data fra MSIS er indirekte identifiserbare og er ikke anonyme. 
 ## Tilgjengelighet
-Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of concept.
+Ikke tilgjengelig enda - det jobbes med tilrettelegging av et anonymt datasett til proof of concept (PoC).
 
 ## Kontaktpersoner
 
 # Datagrunnlag
 ## Variable
 - Kommunenummer 
-- Sykdom (se under)
+- Diagnose
+- PrøvedatoÅr
+- PrævedatoMåned
 
 ## Oppdatering
 <ikke bestemt, sannsynligvis ukentlig eller daglig
