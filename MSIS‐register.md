@@ -6,6 +6,7 @@ Statistikk fra [MSIS](https://www.fhi.no/sm/smittevernveilederen/temakapitler/ms
 Ikke tilgjengelig enda - det jobbes med tilrettelegging av et anonymt datasett til proof of concept (PoC).
 
 ## Kontaktpersoner
+Henvendelser om MSIS-register sendes til msis.drift@fhi.no
 
 # Datagrunnlag
 ## Variable
