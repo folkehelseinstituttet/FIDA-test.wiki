@@ -1,7 +1,7 @@
 NB! Dette er bare en demo på 'data-ark' om produkter. Alle avsnitt må oppdateres etter hvert som det blir endringer. 
 
 # Beskrivelse
-Data fra [MSIS](https://www.fhi.no/sm/smittevernveilederen/temakapitler/msis) gir oversikt over meldingspliktige sykdommer. Data fra MSIS er indirekte identifiserbare og er ikke anonyme. 
+[MSIS](https://www.fhi.no/sm/smittevernveilederen/temakapitler/msis) inneholder data om meldingspliktige tilfeller som meldes fra alle landet medisinsk mikrobiologiske laboratorier og leger som diagnostiserer meldingspliktige sykdommer. Statistikk fra MSIS viser alle meldingspliktige sykdommer, fordelt på geografi og prøvemåned og prøveår. Statistikk fra MSIS i denne løsningen er indirekte identifiserbar, og er beregnet for tilgjengeliggjøring til kommuneleger etter autentisering og autorisering. 
 
 ## Tilgjengelighet
 Ikke tilgjengelig enda - det jobbes med tilrettelegging av et anonymt datasett til proof of concept (PoC).
@@ -14,7 +14,7 @@ Henvendelser om MSIS-register sendes til msis.drift@fhi.no
 - Kommunenummer 
 - Diagnose
 - PrøvedatoÅr
-- PrævedatoMåned
+- PrøvedatoMåned
 
 ## Oppdatering
 <ikke bestemt, sannsynligvis ukentlig eller daglig
