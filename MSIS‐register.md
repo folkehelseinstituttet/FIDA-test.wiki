@@ -4,7 +4,7 @@ NB! Dette er bare en demo på 'data-ark' om produkter. Alle avsnitt må oppdater
 [MSIS](https://www.fhi.no/sm/smittevernveilederen/temakapitler/msis) inneholder data om meldingspliktige tilfeller som meldes fra alle landet medisinsk mikrobiologiske laboratorier og leger som diagnostiserer meldingspliktige sykdommer. Statistikk fra MSIS viser alle meldingspliktige sykdommer, fordelt på geografi og prøvemåned og prøveår. Statistikk fra MSIS i denne løsningen er indirekte identifiserbar, og er beregnet for tilgjengeliggjøring til kommuneleger etter autentisering og autorisering. 
 
 ## Tilgjengelighet
-Ikke tilgjengelig enda - det jobbes med tilrettelegging av et anonymt datasett til proof of concept (PoC).
+Statistikk som inneholder indirekte identifiserbare data er ikke tilgjengelig enda - det jobbes med tilrettelegging av et anonymt datasett til utvalgte brukere i en proof of concept (PoC).
 
 ## Kontaktinformasjon
 Henvendelser om MSIS-register sendes til msis.drift@fhi.no.
