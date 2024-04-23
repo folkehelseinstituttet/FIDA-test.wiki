@@ -8,7 +8,7 @@ Statistikk fra databasen viser testaktivitet i form av antall positive og negati
 Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of concept.
 
 ## Kontaktpersoner
-MSIS-labdatabase: [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
+Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 
 # Datagrunnlag
 ## Variabler
