@@ -21,30 +21,60 @@ Henvendelser om MSIS-register sendes til msis.drift@fhi.no
 ## Spesielle detaljer
 
 ### Sykdommer/Agens
-- Brucellose
-- Campylobacteriose
-- Clostridium_difficile
-- Brucellose
-- Campylobacteriose
-- Clostridiumdifficile
-- Cryptosporidose
-- Denguefeber
-- Difteri
-- E.coli-enteritt
-- Ekinokokkose
-- Flekktyfus
-- Giardiasis
-- Gonore
-- HepatittA
-- HepatittBkronisk
-- HepatittC
-- Kikhoste
-- Koronavirus med utbruddspotensial
-- Kusma
-- Legionellose
-- Listeriose
-- Lymeborreliose
-- Lymfogranulomavenerum(LGV)
+* Botulisme
+* Brucellose
+* Campylobacteriose
+* Chlamydiainfeksjon, genital
+* Clostridium difficile
+* Cryptosporidose
+* Denguefeber
+* Difteri
+* E. coli-enteritt
+* Ekinokokkose
+* Flekktyfus
+* Giardiasis
+* Gonore
+* Hepatitt A
+* Hepatitt B, akutt
+* Hepatitt B, kronisk
+* Hepatitt C
+* Kikhoste
+* Kolera
+* Koronavirus med utbruddspotensial
+* Kusma
+* Legionellose
+* Lepra
+* Listeriose
+* Lyme borreliose
+* Lymfogranuloma venerum (LGV)
+* MRSA
+* Malaria
+* Meslinger
+* Nephropathia epidemica
+* PRP-infeksjon/-smittebærertilstand
+* Paratyfoidfeber
+* Q-feber
+* Resistent enterokokk
+* Resistent gram negativ stav
+* Resistent sopp
+* Resistent stafylokokk (non-MRSA)
+* Rotavirussykdom
+* Salmonellose
+* Shewanellainfeksjon
+* Shigellose
+* Syfilis
+* Syst. H. influenzae-sykdom
+* Syst. gr. A streptokokksykdom
+* Syst. gr. B streptokokksykdom
+* Syst. meningokokksykdom
+* Syst. pneumokokksykdom
+* Tularemi
+* Tyfoidfeber
+* Vibrioinfeksjon
+* Virale infeksjoner i sentralnervesystemet
+* Yersiniose
+* Zikafeber-infeksjon
+
 
 # API informasjon
 Kommer senere, se tilsvarende avsnitt for [Testresultater-fra-MSIS-Labdatabasen](Testresultater-fra-MSIS-Labdatabasen)
