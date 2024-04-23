@@ -6,8 +6,9 @@ NB! Dette er bare en demo på 'data-ark' om produkter. Alle avsnitt må oppdater
 ## Tilgjengelighet
 Ikke tilgjengelig enda - det jobbes med tilrettelegging av et anonymt datasett til proof of concept (PoC).
 
-## Kontaktpersoner
+## Kontaktinformasjon
 Henvendelser om MSIS-register sendes til msis.drift@fhi.no
+Henvendelser om data-produktet rettes til FIDA-teamet (ingen egen e-post adresse ennå)
 
 # Datagrunnlag
 ## Variable
