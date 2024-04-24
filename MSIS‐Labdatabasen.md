@@ -10,6 +10,8 @@ Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of c
 ## Kontaktpersoner
 Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 
+Henvendelser om data-produktet rettes til FIDA-teamet (ingen egen e-post adresse ennå)
+
 # Datagrunnlag
 ## Variabler
 Testaktivitet for luftveisagens og gastroenterittvirus
