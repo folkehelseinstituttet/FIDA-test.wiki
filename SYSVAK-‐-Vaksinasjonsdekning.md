@@ -6,7 +6,11 @@ Statistikk fra [SYSVAK](https://allvis.fhi.no/sysvak/antall-vaksinerte) om vaksi
 ## Tilgjengelighet
 Ikke-sensitiv (prikket) datasett tilgjengelig. Sensitive data arbeides med i en POC.
 
-## Kontaktpersoner
+## Kontaktinformasjon
+
+
+
+Henvendelser om data-produktet rettes til FIDA-teamet (ingen egen e-post adresse ennå)
 
 
 # Datagrunnlag
