@@ -4,7 +4,7 @@ NB! Dette er bare en demo på 'data-ark' om produkter. Alle avsnitt må oppdater
 Statistikk fra [SYSVAK](https://allvis.fhi.no/sysvak/antall-vaksinerte) om vaksinasjonsgrad for kommuner i forskjellige aldersgrupper.
 
 ## Tilgjengelighet
-Ikke-sensitiv (prikket) datasett tilgjengelig. Sensitive data arbeides med i en POC.
+Per i dag er det et anonymt (prikket) datasett tilgjengelig i en "Proof of concept" til utvalgte brukere. Målet på sikt er å kunne tilby statistikk som inneholder indirekte identifiserbare data til konsumenter som har et rettslig grunnlag for å kunne konsumere slik statistikk.
 
 ## Kontaktinformasjon
 
