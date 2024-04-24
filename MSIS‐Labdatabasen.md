@@ -7,7 +7,7 @@ Statistikk fra databasen viser testaktivitet i form av antall positive og negati
 ## Tilgjengelighet
 Ikke tilgjengelig enda - det jobbes med en ikke sensitiv versjon i en proof of concept.
 
-## Kontaktpersoner
+## Kontaktinformasjon
 Henvendelser om MSIS-labdatabase sendes til [labdatabasen@fhi.no](mailto:labdatabasen@fhi.no)
 
 Henvendelser om data-produktet rettes til FIDA-teamet (ingen egen e-post adresse ennå)
