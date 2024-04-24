@@ -8,7 +8,7 @@ Ikke-sensitiv (prikket) datasett tilgjengelig. Sensitive data arbeides med i en 
 
 ## Kontaktinformasjon
 
-
+Henvendelser om SYSVAK-registeret kan sendes på e-post til: sysvak@fhi.no
 
 Henvendelser om data-produktet rettes til FIDA-teamet (ingen egen e-post adresse ennå)
 
