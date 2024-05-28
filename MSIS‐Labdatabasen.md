@@ -38,6 +38,8 @@ Resultatene stammer fra prøver tatt i luftveiene
 - Parainfluensavirus
 - Rhinovirus
 - RS-virus
+- SARS-CoV-2
+
 #### Gastroenterittvirus
 Resultatene stammer fra prøver tatt i avføring
 - Adenovirus 
